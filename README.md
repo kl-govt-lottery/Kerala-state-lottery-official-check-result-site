@@ -1,1 +1,0 @@
-# Kerala-state-lottery-official-check-result-site
